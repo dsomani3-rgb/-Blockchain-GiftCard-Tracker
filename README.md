@@ -58,7 +58,7 @@ flowchart TD
     J --> L[Blockchain Ledger and World State]
     M[Ordering Service] --> I
     M --> J
-    ```
+```
 
 The architecture separates the off-chain application from on-chain business logic through the Fabric Gateway.
 
